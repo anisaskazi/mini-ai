@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clay & Kiln — Handmade Pottery & Ceramics</title>
+  <meta name="description" content="Handmade pottery & ceramic wares: mugs, bowls, vases, plates. Small-batch, artisan-crafted." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cpath fill='%23a0522d' d='M28 14h72v10H28zM22 26h84l-6 16H28zM34 44h60c0 30-10 58-30 70-20-12-30-40-30-70z'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container topbar">
+      <a class="brand" href="#" aria-label="Clay and Kiln home">
+        <svg class="logo" viewBox="0 0 128 128" aria-hidden="true"><path fill="currentColor" d="M28 14h72v10H28zM22 26h84l-6 16H28zM34 44h60c0 30-10 58-30 70-20-12-30-40-30-70z"/></svg>
+        <span>Clay & Kiln</span>
+      </a>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="toolbar">
+        <button class="btn ghost" id="open-cart" aria-label="Open cart">
+          <span>Cart</span>
+          <span class="badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero shadow" aria-label="Welcome">
+      <div class="hero-inner">
+        <div>
+          <div class="searchbar" role="search">
+            <input id="q" type="search" placeholder="Search mugs, bowls, vases… (e.g., speckled mug)" aria-label="Search products" />
+            <button class="btn" id="clear-q" title="Clear search">Clear</button>
+          </div>
+          <h1>Handmade Pottery & Ceramics</h1>
+          <p>Small-batch pieces thrown and glazed by local artisans. Built to be used, loved, and kept for years.</p>
+          <div class="cta">
+            <a class="btn primary" href="#shop">Browse Collection</a>
+            <a class="btn" href="#about">Our Story</a>
+          </div>
+        </div>
+        <div class="art">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1400&auto=format&fit=crop" alt="Hands shaping clay on a pottery wheel" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section id="shop" aria-label="Shop">
+      <div class="filters">
+        <button class="chip active" data-filter="All">All</button>
+        <button class="chip" data-filter="Mugs">Mugs</button>
+        <button class="chip" data-filter="Bowls">Bowls</button>
+        <button class="chip" data-filter="Vases">Vases</button>
+        <button class="chip" data-filter="Plates">Plates</button>
+        <div class="sort">
+          <label for="sort">Sort</label>
+          <select id="sort" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Top Rated</option>
+          </select>
+        </div>
+      </div>
+      <div id="grid" class="grid" aria-live="polite"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <h2>About Clay & Kiln</h2>
+      <p>We’re a tiny studio focused on functional forms and tactile glazes. Each piece is hand-thrown, trimmed, and fired in small batches. Expect subtle variations — that’s the beauty of handmade.</p>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter shadow" aria-label="Newsletter">
+      <div>
+        <h3>Join our studio list</h3>
+        <p class="muted">Be first to hear about restocks, studio notes, and maker workshops.</p>
+        <form id="newsletter-form">
+          <input id="email" type="email" placeholder="you@example.com" aria-label="Email address" required />
+          <div class="news-actions">
+            <button class="btn primary" type="submit">Subscribe</button>
+            <small id="news-msg" class="muted" aria-live="polite"></small>
+          </div>
+        </form>
+      </div>
+      <div class="art" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1600486913747-55e0876a2ee3?q=80&w=1400&auto=format&fit=crop" alt="Glazed ceramic set on linen" />
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot">
+      <div>© <span id="year"></span> Clay & Kiln. All rights reserved.</div>
+      <div class="social" aria-label="Social links">
+        <a href="#" aria-label="Instagram" title="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="Pinterest" title="Pinterest">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.02 2 10.98c0 3.06 1.86 5.68 4.53 6.82-.06-.58-.12-1.46.03-2.09.13-.56.87-3.58.87-3.58s-.22-.45-.22-1.11c0-1.04.6-1.82 1.35-1.82.64 0 .95.48.95 1.05 0 .64-.41 1.6-.62 2.49-.18.75.37 1.37 1.11 1.37 1.34 0 2.38-1.41 2.38-3.44 0-1.8-1.29-3.05-3.13-3.05-2.13 0-3.39 1.6-3.39 3.25 0 .64.25 1.33.57 1.71.06.07.07.13.05.2-.06.22-.2.69-.23.78-.04.12-.13.16-.24.1-.89-.41-1.45-1.7-1.45-2.74 0-2.23 1.62-4.28 4.67-4.28 2.45 0 4.35 1.75 4.35 4.09 0 2.43-1.53 4.39-3.66 4.39-.72 0-1.39-.37-1.62-.81l-.44 1.69c-.16.61-.6 1.37-.89 1.83.67.21 1.38.32 2.12.32 5.52 0 10-4.02 10-8.98C22 6.02 17.52 2 12 2z"/></svg>
+        </a>
+        <a href="#" aria-label="Email" title="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Shopping cart">
+    <div class="scrim" id="close-cart" tabindex="-1"></div>
+    <div class="panel">
+      <header class="panel-header container">
+        <strong>Cart</strong>
+        <button class="btn" id="close-cart-btn" aria-label="Close cart">Close</button>
+      </header>
+      <div class="cart-items container" id="cart-items"></div>
+      <footer class="panel-footer container">
+        <div class="panel-total">
+          <strong>Total</strong>
+          <strong id="cart-total">₹0</strong>
+        </div>
+        <button class="btn primary" id="checkout">Checkout</button>
+      </footer>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
